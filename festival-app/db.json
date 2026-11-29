@@ -1,0 +1,58 @@
+{
+  "artistas": [
+    {
+      "id": "1",
+      "nombre": "Aterciopelados",
+      "genero": "Rock Alternativo",
+      "pais": "Colombia"
+    },
+    {
+      "id": "2",
+      "nombre": "Bomba Estéreo",
+      "genero": "Electrónica Tropical",
+      "pais": "Colombia"
+    },
+    {
+      "id": "3",
+      "nombre": "Soda Stereo",
+      "genero": "Rock en Español",
+      "pais": "Argentina"
+    },
+    {
+      "nombre": "Miguel",
+      "genero": "Jazz",
+      "pais": "Ecuador",
+      "id": "pdWKlYSTQ1k"
+    },
+    {
+      "nombre": "Zoé",
+      "genero": "Rock ",
+      "pais": "México",
+      "id": "yttKjiBFvt4"
+    }
+  ],
+  "presentaciones": [
+    {
+      "id": "101",
+      "artistaId": "1",
+      "escenario": "Escenario Principal",
+      "fecha": "2026-12-10",
+      "hora": "20:00"
+    },
+    {
+      "id": "102",
+      "artistaId": "2",
+      "escenario": "Carpa Electrónica",
+      "fecha": "2026-12-10",
+      "hora": "22:30"
+    },
+    {
+      "id": "103",
+      "artistaId": "1",
+      "escenario": "Escenario Acústico",
+      "fecha": "2026-12-11",
+      "hora": "17:00"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
